@@ -1,0 +1,100 @@
+/* Only applies to Add User page */
+.add-page .main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem;
+}
+
+/* Card styling */
+.add-page .form-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Title */
+.add-page .form-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #2e2e2e;
+    text-align: center;
+}
+
+/* Alerts */
+.add-page .alert.error {
+    background: #ffe6e6;
+    color: #cc0000;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+}
+
+/* Form groups */
+.add-page .form-group {
+    margin-bottom: 1rem;
+}
+
+.add-page label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.add-page input {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: #f9f9f9;
+    transition: border-color 0.3s;
+}
+
+.add-page input:focus {
+    border-color: #4CAF50;
+    background: #fff;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+    outline: none;
+}
+
+/* Buttons */
+.add-page .form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.2rem;
+}
+
+.add-page .btn.primary {
+    background: #4CAF50;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    flex: 1;
+    text-align: center;
+}
+
+.add-page .btn.primary:hover {
+    background: #43a047;
+}
+
+.add-page .btn.secondary {
+    background: #f0f0f0;
+    color: #555;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    flex: 1;
+    text-align: center;
+}
+
+.add-page .btn.secondary:hover {
+    background: #e0e0e0;
+}
